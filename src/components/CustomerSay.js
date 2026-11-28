@@ -1,9 +1,9 @@
 import React from 'react'
-import {Link} from 'react-router-dom'
 import Character1 from '../assets/Character1.jpeg'
 import Character2 from '../assets/Character2.jpeg'
 import Character3 from '../assets/Character3.jpeg'
 import Character4 from '../assets/Character4.jpeg'
+import {useState} from 'react'
 
 const initialTestimonials=[
     {
@@ -36,22 +36,22 @@ const initialTestimonials=[
     }
 ]
 function CustomerSay(){
-    const [testimonials,setTestimonials]=useState(initialTestimonials);
+    const [testimonials]=useState(initialTestimonials);
     return(
         <section className='testimonials-section'>
             <div className='container'>
                 <h2>Testimonials</h2>
                 <div className='grid-4'>
-                    {testimonials.map((item)=>{
+                    {testimonials.map((item)=>(
                         <article key={item.id} className='testimonial-card'>
                             <div className='testimonial-rating'>{item.rating}</div>
-                            <div className='testimonial-content'>
+                            <div className='testimonial-profile'>
                                 <img src={item.image} alt={item.name} />
                                 <h3>{item.name}</h3>
                             </div>
                             <p>{item.review}</p>
                         </article>
-                    })}
+                    ))}
                 </div>
             </div>
         </section>

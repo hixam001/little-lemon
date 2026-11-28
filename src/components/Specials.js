@@ -3,6 +3,7 @@ import {Link} from 'react-router-dom'
 import GreekSalad from '../assets/greek salad.jpg'
 import Bruschetta from '../assets/bruchetta.svg'
 import LemonDessert from '../assets/lemon dessert.jpg'
+import {useState} from 'react'
 
 const initialSpecials=[
     {
@@ -28,7 +29,7 @@ const initialSpecials=[
     }
 ]
 function Specials(){
-    const [special,Setspecial] = useState(initialSpecials);
+    const [special] = useState(initialSpecials);
     return(
         <section className='specials-section'>
             <div className='container'>
@@ -39,16 +40,16 @@ function Specials(){
                     </Link>
                 </div>
                 <div className='grid-3'>
-                    {Specials.map((item)=>
+                    {special.map((item)=>
                         <article key='item.id' className='specials-card'>
                             <img src={item.image} alt={item.title} />
                             <div className="special-card-body">
-                                <div className="special-card-header">
+                                <div className="special-card-title">
                                     <h3>{item.title}</h3>
                                     <span className='special-price'>{item.price}</span>
                                 </div>
                                 <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua</p>
-                                <div className='special-footer'>
+                                <div className='special-card-footer'>
                                     <Link to='/order-online'>Order a Delivery</Link>
                                 </div>
                             </div>

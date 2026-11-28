@@ -3,7 +3,7 @@ import {Routes,Route} from 'react-router-dom'
 import HomePage from './HomePage.js'
 import BookingPage from './BookingPage.js'
 import Chicago from './Chicago.js'
-import Specials from 'Specials.js'
+import Specials from './Specials.js'
 
 function Main(){
     return(

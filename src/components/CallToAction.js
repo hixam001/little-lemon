@@ -15,8 +15,8 @@ function CallToAction(){
                         <button className='btn-primary'>Reserve a Table</button>
                     </Link>
                 </div>
-                <div className='hero-section'>
-                    <img src={RestaurantFood} alt='Image Of a waiter holding ' />
+                <div className='hero-image'>
+                    <img src={RestaurantFood} alt='Waiter holding food' />
                 </div>
             </div>
         </section>
