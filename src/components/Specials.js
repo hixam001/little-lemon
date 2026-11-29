@@ -36,7 +36,7 @@ function Specials(){
                 <div className='specials-header'>
                     <h2>Specials</h2>
                     <Link to='/menu'>
-                        <button className='btn-primary'>Online Menu</button>
+                        <button className='btn-primary' aria-label="On Click">Online Menu</button>
                     </Link>
                 </div>
                 <div className='grid-3'>

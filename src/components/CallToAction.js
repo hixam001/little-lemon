@@ -12,7 +12,7 @@ function CallToAction(){
                         Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua, with additional placeholder variations available in the source text.
                     </p>
                     <Link to='/booking'>
-                        <button className='btn-primary'>Reserve a Table</button>
+                        <button className='btn-primary' aria-label="On Click">Reserve a Table</button>
                     </Link>
                 </div>
                 <div className='hero-image'>
