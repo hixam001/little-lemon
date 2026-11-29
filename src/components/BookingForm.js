@@ -39,7 +39,7 @@ function BookingForm({availableTimes=[],dispatch,submitForm }){
                 <option>Birthday</option>
                 <option>Anniversary</option>
             </select>
-            <input type="submit" value="Make Your reservation" disabled={!isFormValid} aria-disable={!isFormValid} />
+            <input type="submit" value="Make Your reservation" disabled={!isFormValid} aria-disabled={!isFormValid} />
         </form>
     );
 }
