@@ -20,7 +20,7 @@ function Footer(){
                             <li><Link to='/login'>Login</Link></li>
                         </ul>
                     </div>
-                    <div class='footer-col' aria-label='Footer Contact'>
+                    <div className='footer-col' aria-label='Footer Contact'>
                         <address>
                             <h3>Contact</h3>
                             <ul>
