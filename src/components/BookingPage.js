@@ -1,7 +1,8 @@
+import BookingForm from './BookingForm';
 function BookingPage(){
     return(
-        <section>
-            <h1>Booking</h1>
+        <section className='container'>
+            <BookingForm />
         </section>
     )
 }

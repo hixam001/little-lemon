@@ -42,14 +42,14 @@ function CustomerSay(){
             <div className='container'>
                 <h2>Testimonials</h2>
                 <div className='grid-4'>
-                    {testimonials.map((item)=>(
-                        <article key={item.id} className='testimonial-card'>
-                            <div className='testimonial-rating'>{item.rating}</div>
+                    {testimonials.map((testimonial)=>(
+                        <article key={testimonial.id} className='testimonial-card'>
+                            <div className='testimonial-rating'>{testimonial.rating}</div>
                             <div className='testimonial-profile'>
-                                <img src={item.image} alt={item.name} />
-                                <h3>{item.name}</h3>
+                                <img src={testimonial.image} alt={testimonial.name} />
+                                <h3>{testimonial.name}</h3>
                             </div>
-                            <p>{item.review}</p>
+                            <p>{testimonial.review}</p>
                         </article>
                     ))}
                 </div>
