@@ -19,7 +19,7 @@ export function updateTimes(state,action){
 }
 
 function Main(){
-    const [availableTimes,dispatch]=useReducer(updateTimes,[],initializeTimes())
+    const [availableTimes,dispatch]=useReducer(updateTimes,initializeTimes())
 
     return(
         <main>
@@ -27,7 +27,7 @@ function Main(){
                 <Route path='/' element={<HomePage />}></Route>
                 <Route path='/about' element={<Chicago />}></Route>
                 <Route path='/menu' element={<Specials />}></Route>
-                <Route path='/booking' element={<BookingPage />} availableTimes={availableTimes} dispatch={dispatch}></Route>
+                <Route path='/booking' element={<BookingPage availableTimes={availableTimes} dispatch={dispatch} />} ></Route>
             </Routes>
         </main>
     )
